@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonatra: on-device speech translation for factories and warehouses</title>
+  <meta name="description" content="Two-way Vietnamese–English and Vietnamese–Chinese interpreting that runs entirely on the device. No Internet, no cloud.">
+  <meta property="og:title" content="Sonatra">
+  <meta property="og:description" content="On-device speech translation for factories and warehouses.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sonatra-ai.github.io/">
+  <meta name="theme-color" content="#1445e1">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/big-shoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wave" viewBox="0 0 92 60"><path d="M4 24v12M16 14v32M28 22v16M40 4v52M52 16v28M64 8v44M76 20v20M88 26v8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="speaker" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM15.500 9a4.500 4.500 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="hero page">
+  <div class="wrap">
+    <nav aria-label="Page sections">
+      <a href="#watch">Demo</a>
+      <a href="#how">How it works</a>
+      <a href="#results">Key results</a>
+    </nav>
+    <h1>Sonatra</h1>
+    <div class="hero-grid">
+      <div>
+        <p class="tagline">On-device speech translation for factories and warehouses</p>
+        <p class="langs"><span>Vietnamese ↔ English</span><span>Vietnamese ↔ Chinese</span></p>
+        <a class="go" href="#watch">Watch the demo</a>
+      </div>
+    </div>
+  </div>
+  <div class="bars" id="bars" aria-hidden="true"></div>
+</header>
+
+<main>
+  <!-- DEMO -->
+  <section class="watch page" id="watch">
+    <div class="wrap">
+      <h2>Watch the demo</h2>
+      <div class="demo" id="demo" data-youtube="">
+        <p class="soon">Demo video coming soon</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem wrap page" id="problem">
+    <h2>The <span class="nb">real-world</span> problem</h2>
+    <div class="facts">
+      <p class="fact">
+        <strong>6.1M+</strong>
+        <span>people work for foreign-invested firms in Vietnam (2025)</span>
+      </p>
+      <div class="fact">
+        <strong>5%</strong>
+        <span>of Vietnam’s total workforce has working English proficiency</span>
+      </div>
+    </div>
+    <p class="source">Sources: NSO Vietnam, Economic Census 2026 (preliminary). ManpowerGroup, Total Workforce Index 2022.</p>
+
+    <ul class="pains">
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 36h21a8 8 0 0 0 1.500-15.900A12 12 0 0 0 13.500 18 9 9 0 0 0 14 36zM6 6l36 36"/></svg>
+        <h3>Audio can’t go to the cloud</h3>
+        <p>Conversations on site can reveal production details, so many factories do not allow audio to be sent to the cloud.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 24h5l3-9 5 22 5-32 5 38 5-27 4 12 2-4h4"/></svg>
+        <h3>Speech is noisy and mixed</h3>
+        <p>General-purpose apps struggle with regional accents and mixed Vietnamese–English speech. On a loud factory floor, they perform even worse.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 44 41H4zM24 19v10M24 35v.1"/></svg>
+        <h3>One wrong word is costly</h3>
+        <p>A wrong number, part code or safety term can mean defects, delays or injuries.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- USE CASES -->
+  <section class="cases page" id="use-cases">
+    <div class="wrap">
+      <h2>Where it’s needed</h2>
+      <p class="lead">When two people don’t share a language, a small misunderstanding can become a real problem. Sonatra helps them understand each other right away.</p>
+
+      <ul class="moments">
+        <li>
+          <h3>Shift handover</h3>
+          <p>The night shift says 250 boxes. The day shift hears 215. <b>The day starts with the wrong number.</b></p>
+        </li>
+        <li>
+          <h3>Training new workers</h3>
+          <p>A new worker doesn’t understand one step, but is too shy to ask. <b>The mistake happens later, at the machine.</b></p>
+        </li>
+        <li>
+          <h3>Loading at the warehouse</h3>
+          <p>Two people get different counts, but can’t explain why to each other. <b>The truck has to wait.</b></p>
+        </li>
+        <li>
+          <h3>Fixing a machine</h3>
+          <p>The operator saw what went wrong, but can’t tell the foreign expert. <b>The repair takes longer.</b></p>
+        </li>
+        <li>
+          <h3>Checking quality</h3>
+          <p>The inspector finds a defect, but can’t ask the worker how it happened. <b>The same defect comes back.</b></p>
+        </li>
+        <li>
+          <h3>Private talks</h3>
+          <p>A worker has a question about a pay slip, but doesn’t want to ask in front of the crew. <b>No one can translate in private, so the question is never asked.</b></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section class="how page" id="how">
+    <div class="wrap">
+      <h2>From speech to speech, all on the device</h2>
+      <div class="how-top">
+        <p class="lead">Six steps, one device. No Internet, no cloud.</p>
+        <p class="pairs"><span>Vietnamese ↔ English</span><span>Vietnamese ↔ Chinese</span></p>
+      </div>
+
+      <div class="flow">
+        <p class="end"><svg aria-hidden="true"><use href="#wave"/></svg><span>You speak</span></p>
+
+        <div class="chip">
+          <div class="zone z3">
+            <h3>Listen</h3>
+            <ol>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.500 21h7"/></svg></span>
+                <div><h4>Microphone</h4><p>Hold to speak, or go hands-free</p></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+                <div><h4>Language detection</h4><p>No need to choose first</p></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h9"/></svg></span>
+                <div><h4>Speech to text</h4><p>Writes down what you say</p></div>
+              </li>
+            </ol>
+          </div>
+          <div class="zone z2">
+            <h3>Translate</h3>
+            <ol>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h13v16H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM4 18a2 2 0 0 1 2-2h13M9 8h6"/></svg></span>
+                <div><h4>Numbers and terms</h4><p>Fixes numbers and factory words</p></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17l-4-4M21 16H4l4 4"/></svg></span>
+                <div><h4>Translation</h4><p>Turns it into the other language</p></div>
+              </li>
+            </ol>
+          </div>
+          <div class="zone z1">
+            <h3>Speak</h3>
+            <ol>
+              <li>
+                <span class="ic"><svg aria-hidden="true"><use href="#speaker"/></svg></span>
+                <div><h4>Text to speech</h4><p>Reads the translation out loud</p></div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <p class="end"><svg aria-hidden="true"><use href="#wave"/></svg><span>They hear it in their language</span></p>
+      </div>
+      <ul class="feats">
+        <li>
+          <h3>Numbers stay correct</h3>
+          <p>Long numbers are easy to mishear: <span lang="vi">“hai nghìn ba trăm linh năm”</span>. <b>Sonatra gives the exact number: 2,305.</b></p>
+        </li>
+        <li>
+          <h3>You can mix languages</h3>
+          <p>Workers often mix two languages: <span lang="vi">“check lại cái box ở line 3”</span>. <b>Sonatra still understands: <span class="nb">“Re-check</span> the box on line 3”.</b></p>
+        </li>
+        <li>
+          <h3>It uses your own words</h3>
+          <p>Every factory has its own machine names, part codes and safety terms. <b>Add them on site, and Sonatra will use them.</b></p>
+        </li>
+        <li>
+          <h3>It asks when it’s not sure</h3>
+          <p>On a noisy floor, some words are hard to hear. <b>Sonatra asks you to repeat, instead of guessing.</b></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results wrap page" id="results">
+    <h2>Key results</h2>
+    <div class="tiles">
+      <div class="tile t-speed">
+        <p class="num">1.0 s</p>
+        <p class="what">Time to first byte latency: from the end of speech to the first translated audio</p>
+        <div class="timing">
+          <p><span>VI→EN</span><i style="--w:56.5%"></i><b>0.78 s</b></p>
+          <p><span>EN→VI</span><i style="--w:78.3%"></i><b>1.08 s</b></p>
+          <p><span>VI→ZH</span><i style="--w:100%"></i><b>1.38 s</b></p>
+          <p><span>ZH→VI</span><i style="--w:47.8%"></i><b>0.66 s</b></p>
+        </div>
+      </div>
+
+      <div class="tile t-wer">
+        <p class="num">3.5%</p>
+        <p class="what">word error rate, lower is better</p>
+        <div class="errs">
+          <p><span>Vietnamese</span><i style="--w:8%"></i><b>0.6%</b></p>
+          <p><span>English</span><i style="--w:100%"></i><b>7.5%</b></p>
+          <p><span>Chinese</span><i style="--w:32%"></i><b>2.4%</b></p>
+        </div>
+      </div>
+
+      <div class="tile t-comet">
+        <p class="num">0.87</p>
+        <p class="what">COMET translation score, higher is better</p>
+        <p class="split"><span>VI→EN <b>0.87</b></span><span>EN→VI <b>0.82</b></span><span>VI→ZH <b>0.89</b></span><span>ZH→VI <b>0.90</b></span></p>
+      </div>
+    </div>
+    <p class="note">Large figures are the average of all languages or directions. VI = Vietnamese, EN = English, ZH = Chinese.</p>
+  </section>
+
+  <!-- HARDWARE AND FOOTER -->
+  <div class="last page">
+  <section class="specs" id="specs">
+    <div class="wrap">
+      <h2>Powered by Qualcomm Dragonwing™</h2>
+      <p class="device">QCS6490, inside the HSPTEK AIBOX 6490 <span>Speech recognition, translation and voice all run on this one chip, with no cloud.</span></p>
+      <dl>
+        <div><dt>Peak RAM</dt><dd>3.0 <small>of 8 GB</small></dd></div>
+        <div><dt>Total model size</dt><dd>1,350 <small>MB</small></dd></div>
+        <div><dt>NPU graphs, run fully on Hexagon</dt><dd>5</dd></div>
+        <div><dt>Quantization: NPU / Qwen3</dt><dd>W8A16 <small>/ Q4_0</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+  <div class="wrap">
+    <p>Team SEASALT</p>
+    <img class="event" src="assets/onevoice-ai-challenge.png" width="560" height="142" alt="OneVoice AI Challenge 2026" loading="lazy">
+    <img class="partners" src="assets/partners.png" width="900" height="54" alt="Saigon AI Hub, Qualcomm" loading="lazy">
+  </div>
+</footer>
+  </div>
+</main>
+
+<script>
+  // Video: replaces the "coming soon" panel once data-youtube has a YouTube link (or video ID).
+  (function () {
+    var demo = document.getElementById('demo');
+    var match = demo.dataset.youtube.trim().match(/(?:^|youtu\.be\/|[?&]v=|\/(?:shorts|embed|live)\/)([\w-]{11})(?![\w-])/);
+    if (!match) return;
+    var frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + match[1] + '?rel=0&playsinline=1';
+    frame.title = 'Sonatra demo video';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    demo.replaceChildren(frame);
+    demo.classList.add('has-video');
+  })();
+
+  // Hero: decorative sound bars.
+  (function () {
+    var html = '';
+    for (var i = 0; i < 72; i++) {
+      var h = 18 + 82 * Math.abs(Math.sin(i * 0.37) * Math.sin(i * 0.11 + 0.6));
+      html += '<i style="height:' + h.toFixed(0) + '%;animation-delay:-' + ((i * 0.23) % 2.6).toFixed(2) + 's"></i>';
+    }
+    document.getElementById('bars').innerHTML = html;
+  })();
+
+  // Wide screens: one turn of the wheel moves one page. Pages taller than the window scroll normally first.
+  (function () {
+    var wide = matchMedia("(min-width: 64rem) and (min-height: 35rem)");
+    var calm = matchMedia("(prefers-reduced-motion: reduce)");
+    var pages = Array.prototype.slice.call(document.querySelectorAll(".page"));
+    var movingUntil = 0, waitForPause = false, lastWheel = 0;
+    addEventListener("wheel", function (e) {
+      if (!wide.matches || e.ctrlKey || e.shiftKey || !e.deltaY) return;
+      var now = Date.now(), gap = now - lastWheel;
+      lastWheel = now;
+      if (now < movingUntil) { e.preventDefault(); return; }
+      // A touchpad keeps sending events after the swipe: wait for a short pause, at most 0.6 s.
+      if (waitForPause && gap < 90 && now < movingUntil + 600) { e.preventDefault(); return; }
+      waitForPause = false;
+      var down = e.deltaY > 0, i = 0;
+      pages.forEach(function (p, k) { if (p.getBoundingClientRect().top <= 4) i = k; });
+      var box = pages[i].getBoundingClientRect();
+      if (down && box.bottom > innerHeight + 4) return;
+      if (!down && box.top < -4 && box.height > innerHeight + 4) return;
+      var next = down ? i + 1 : (box.top < -4 ? i : i - 1);
+      if (!pages[next]) return;
+      e.preventDefault();
+      movingUntil = now + (calm.matches ? 150 : 750);
+      waitForPause = true;
+      var top = pages[next].getBoundingClientRect().top + scrollY;
+      if (!down && pages[next].offsetHeight > innerHeight + 4) top += pages[next].offsetHeight - innerHeight;
+      scrollTo({ top: top, behavior: calm.matches ? "auto" : "smooth" });
+    }, { passive: false });
+  })();
+</script>
+</body>
+</html>
